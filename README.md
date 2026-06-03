@@ -2,5 +2,5 @@
 
 スマートフォンアプリ「パチカウント」のプライバシーポリシーを公開するためのリポジトリです。
 
-- 公開ページ: https://mnymnx.github.io/pachicount-privacy/
+- 公開ページ: https://neverknowsbestapps.github.io/pachicount-privacy/
 - アプリ本体のソースコードは含みません（このリポジトリはポリシー公開専用です）。
